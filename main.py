@@ -1,11 +1,12 @@
 from game.board import Board 
 from agents.random_agent import RandomAgent
+from agents.human_agent import HumanAgent
 from game.constant import PLAYER_O, PLAYER_X, DRAW
 
 
 def main():
    board = Board()
-   agent_x = RandomAgent()
+   agent_x = HumanAgent()
    agent_o = RandomAgent()
    
    print("Start Tic Tac Toe... \n")
