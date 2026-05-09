@@ -1,6 +1,7 @@
 from game.constant import  BOARD_COLUMNS, BOARD_ROWS
+from agents.base_agent import BaseAgent
 
-class HumanAgent: 
+class HumanAgent(BaseAgent): 
 
     def choose_action(self, board): 
 
